@@ -1,0 +1,135 @@
+body, html {
+  margin: 0;
+  padding: 0;
+  font-family: 'Rubik', sans-serif;
+  height: 100%;
+}
+
+.background-overlay {
+  background: url("https://images.unsplash.com/photo-1531297484001-80022131f5a1?auto=format&fit=crop&w=1600&q=80") no-repeat center center fixed;
+  background-size: cover;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  backdrop-filter: blur(2px);
+}
+
+.card-glass {
+  backdrop-filter: blur(25px);
+  background: rgba(255, 255, 255, 0.03);
+  border-radius: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  padding: 40px 30px;
+  max-width: 700px;
+  width: 100%;
+  box-shadow: 0 0 30px rgba(0, 0, 0, 0.4);
+  color: white;
+}
+
+h2 {
+  text-align: center;
+  font-weight: 600;
+  font-size: 2rem;
+  margin-bottom: 5px;
+}
+
+.tagline {
+  text-align: center;
+  font-size: 1rem;
+  color: #ddd;
+  margin-bottom: 25px;
+  opacity: 0.85;
+}
+
+h2 .material-icons {
+  font-size: 28px;
+  vertical-align: middle;
+  color: #00ffe0;
+}
+
+label {
+  margin-bottom: 8px;
+  font-weight: 500;
+  color: #ffffffcc;
+}
+
+.form-control,
+.form-select {
+  background: rgba(230, 223, 223, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 12px;
+  color: #fff;
+  padding: 12px;
+  appearance: none;
+}
+
+.form-control::placeholder {
+  color: white;
+  font-weight: bold;
+}
+
+.form-control:focus,
+.form-select:focus {
+  box-shadow: 0 0 8px #1b2c2a;
+  border-color: #4d605e;
+  outline: none;
+  color: #000000;
+  font-weight: bold;
+}
+
+.form-select option {
+  background: #2a2a2a;
+  color: #fff;
+}
+
+.btn-gradient {
+  background: linear-gradient(45deg, #00ffe0, #00aaff);
+  color: #000;
+  font-weight: 600;
+  padding: 12px 28px;
+  border-radius: 12px;
+  border: none;
+  transition: 0.3s ease;
+  margin-top: 20px;
+  box-shadow: 0 0 20px #00ffe044;
+}
+
+.btn-gradient:hover {
+  background: linear-gradient(45deg, #00ffe0, #00c9f0);
+  box-shadow: 0 0 10px #00ffe0cc;
+  color:black;
+}
+
+#translatedOutput {
+  margin-top: 25px;
+  padding: 14px;
+  background: rgba(192, 196, 194, 0.12);
+  color: #caffec;
+  border: 1px solid rgba(0, 255, 170, 0.3);
+  border-radius: 12px;
+  font-size: 1.1rem;
+  font-weight: 500;
+}
+
+.copy-btn-wrapper .btn {
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  color: #fff;
+  border-radius: 8px;
+  padding: 4px 10px;
+  font-size: 0.9rem;
+  transition: all 0.3s ease;
+}
+
+.copy-btn-wrapper .btn:hover {
+  background: rgba(0, 255, 200, 0.2);
+  border-color: #00ffe0;
+  color: #00ffe0;
+}
+
+@media (max-width: 768px) {
+  .card-glass {
+    padding: 30px 20px;
+  }
+}
